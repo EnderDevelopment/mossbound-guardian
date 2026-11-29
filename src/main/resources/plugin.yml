@@ -1,0 +1,7 @@
+name: MossyStoneGolemPlugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+author: EnderDevelopment
+description: A plugin that creates mossy stone golems that attack when given a stone tool
+authors: [EnderDevelopment]
+api-version: "1.21"
